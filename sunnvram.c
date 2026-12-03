@@ -373,7 +373,7 @@ void parse_sernum(char *val)
 
 		if (ptr[i] >= 'a')
 		{
-			nibble = 9 + (ptr[i] - 'a');
+			nibble = 10 + (ptr[i] - 'a');
 		}
 		else
 		{
